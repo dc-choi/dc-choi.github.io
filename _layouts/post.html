@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article>
+<p class="when">{{ page.slug }}번째 글, <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y.%m.%d' }}</time></p>
+<h1>{{ page.title | escape }}</h1>
+{{ content }}
+</article>

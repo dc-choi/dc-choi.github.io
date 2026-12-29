@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>{{ page.title | escape }} | 최동철</title>
+<meta name="description" content="{{ page.description | escape }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:type" content="{% if page.url == '/blog/' %}website{% else %}article{% endif %}">
+<meta property="og:url" content="https://dc-choi.github.io{{ page.url }}">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" integrity="sha384-GIdEBaqGN9mNkDkMkzMHW8EKUqtpPIe/sLj1X7DIrnc9uPtLROJgmuDlh+3rBw0j" crossorigin="anonymous">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="blog">
+<nav aria-label="목차">
+<div>
+<a href="/#intro">Intro</a>
+<a href="/#work">Work Experience</a>
+<a href="/#personal">Personal Experience</a>
+<a href="/#skills">Skills</a>
+<a href="/#education">Education</a>
+<a href="/blog/" aria-current="{% if page.url == '/blog/' %}page{% else %}true{% endif %}">블로그</a>
+</div>
+</nav>
+<main>
+{{ content }}
+</main>
+</body>
+</html>

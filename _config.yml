@@ -1,0 +1,13 @@
+timezone: Asia/Seoul
+future: true
+collections:
+  blog:
+    output: true
+    permalink: /blog/:name/
+defaults:
+  - scope: { path: "", type: blog }
+    values: { layout: post }
+excerpt_separator: ""
+# 본문의 ...과 --를 다른 기호로 바꾸지 않음
+kramdown:
+  typographic_symbols: { hellip: "...", ndash: "--", mdash: "---" }

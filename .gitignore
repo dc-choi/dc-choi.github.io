@@ -1,0 +1,15 @@
+.DS_Store
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+node_modules/
+Gemfile.lock
+.env*
+.claude/
+.mcp.json
+_private/
+.idea/
+.vscode/
+*.log
